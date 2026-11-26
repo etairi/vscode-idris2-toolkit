@@ -362,8 +362,8 @@ M0 → M1 → M2 → M3 → M14).
   `j-nava.idris2-language-support` (also `idris2`) → README asks to disable it (Q4).
 - **Open questions.** Q3 (fork vs fresh grammar), Q4 (language id and scope names).
 - **Upstream.** None.
-- **Status: done** (2026-09-27). Commit `90ce347`, with the CI fixes `eb29a8f` and `0cb58b0`
-  (the run on `90ce347` failed on Windows); CI run 36327566094 (on `0cb58b0`) green on
+- **Status: done** (2026-09-27). Commit `e9b0c8c`, with the CI fixes `9755f28` and `10c6ab9`
+  (the run on `e9b0c8c` failed on Windows); CI run 36327566094 (on `10c6ab9`) green on
   ubuntu-latest, macos-latest and windows-latest. As built — where the implementation reads or
   departs from the text above, the activation-time measurements and the acceptance record:
   `docs/as-built/M0.md`.
@@ -434,9 +434,9 @@ M0 → M1 → M2 → M3 → M14).
 - **Open questions.** Q2 (install pack now?), E2 (also: the exact pack install command and
   the per-OS Idris 2 install route on Linux/Windows).
 - **Upstream.** U1.2 (a server flag printing its TTC version) makes the verdict exact.
-- **Status: done** (2026-09-27). Commit `8de65af`, with the CI test fixes `3643ba7` and `6334a30`
-  (the run on `8de65af` failed on ubuntu and Windows, the one on `3643ba7` on Windows); CI run
-  36349376366 (on `6334a30`) green on ubuntu-latest, macos-latest and windows-latest. As built —
+- **Status: done** (2026-09-27). Commit `5eb82b4`, with the CI test fixes `0481240` and `92ac113`
+  (the run on `5eb82b4` failed on ubuntu and Windows, the one on `0481240` on Windows); CI run
+  36349376366 (on `92ac113`) green on ubuntu-latest, macos-latest and windows-latest. As built —
   the deviations from the text above (among them the pair verdict and Restricted Mode), the
   three review rounds and the gate runs: `docs/as-built/M1.md`.
 
@@ -517,8 +517,8 @@ M0 → M1 → M2 → M3 → M14).
   reading of the backoff and give-up) — all three decided by the user on 2026-09-28 (§9) and
   implemented (`docs/as-built/M2.md`, *Transport*, *Resource limits*, *Sessions*).
 - **Upstream.** U2.8 (frame program output on stdio), U2.9 (fresh error id), U2.5 (severity).
-- **Status: done** (2026-09-28). Commit `09a3809`, and `2486530` (native Windows dropped, §9); CI
-  run 36483316082 (on `2486530`) green on ubuntu-latest and macos-latest; the run on `09a3809`
+- **Status: done** (2026-09-28). Commit `d06e4f7`, and `f5b9372` (native Windows dropped, §9); CI
+  run 36483316082 (on `f5b9372`) green on ubuntu-latest and macos-latest; the run on `d06e4f7`
   (36482113256) was green on both and failed 25 unit tests on windows-latest, whose job was then
   removed. As built — the deviations from the text above (among them the transport, consent,
   configuration changes and resource limits), the measurements, the review and verification
@@ -617,7 +617,7 @@ M0 → M1 → M2 → M3 → M14).
 - **Upstream.** U2.2 (positional `name-at`), U2.1 (`who-calls`), U2.11 (populated
   `:type`/`:doc-overview`/`:namespace` in `:highlight-source` — zero-round-trip hover and inlay
   hints).
-- **Status: done** (2026-09-29). Commit `04e96aa`; CI run 36674477234 (on `04e96aa`) green on
+- **Status: done** (2026-09-29). Commit `7c42627`; CI run 36674477234 (on `7c42627`) green on
   ubuntu-latest and macos-latest. Before the commit: four review rounds, each followed by a
   re-integration with every gate green on macOS. After it, a fifth review (a verification pass of
   the fourth round's fixes) and a sixth (a verification pass of the fifth's) changed code and
@@ -758,7 +758,7 @@ M0 → M1 → M2 → M3 → M14).
   U1.3 (README kind table).
 - **Status: implemented for IDE mode** (2026-09-30; the user's decisions of 2026-10-01, §9,
   implemented the same day, every gate green after them; then the convergence pass of the layout
-  refusal, §9, 2026-10-01, `docs/as-built/M4.md`, *Convergence pass*); committed as `982d2fc` (2026-10-01), CI run 36953444016
+  refusal, §9, 2026-10-01, `docs/as-built/M4.md`, *Convergence pass*); committed as `d86270c` (2026-10-01), CI run 36953444016
   green on ubuntu and macOS. M5 had not shipped, so by the
   ownership rule above `LspBackend.edit()`/`holes()`, the LSP acceptance and the contract suite were
   M5's (built there, 2026-10-02, `docs/as-built/M5.md`); the goal panel stays M7's. The IDE-mode acceptance was tested with these corrections of its
@@ -838,7 +838,7 @@ M0 → M1 → M2 → M3 → M14).
 - **Upstream.** U1.1 (0.8.0 branch), U1.2 (real version), U1.3 (capability advertisement and
   README kind table), U1.5 (dirty files).
 - **Status: implemented** (2026-10-02, with the user's decisions of 2026-10-01, §9, and M4's LSP half:
-  `LspBackend.edit()`/`holes()`, the LSP acceptance and the contract suite); committed as `e4eedaa`
+  `LspBackend.edit()`/`holes()`, the LSP acceptance and the contract suite); committed as `80b0d96`
   (2026-10-24), CI run 39986288643 green on ubuntu and macOS. pack and
   idris2-lsp were installed for it (§9 Q2). Deviations from the text above (among them: F35's code-3
   safety net cannot occur, the live form is code 4; `browseNamespace` answers symbols; no IDE-mode
@@ -890,7 +890,7 @@ M0 → M1 → M2 → M3 → M14).
 - **Open questions.** E9 (`-p`/opts in the shadow with `depends = contrib`), E22 (measured
   latency: warm shadow session vs cold spawn vs sibling retry), Q6 (on by default?).
 - **Upstream.** U3 removes the need for shadow copies; U1.5 for LSP users.
-- **Status: implemented** (2026-10-24), committed as `ddabd4f`, CI run 40004468317 green on ubuntu
+- **Status: implemented** (2026-10-24), committed as `db07606`, CI run 40004468317 green on ubuntu
   and macOS; `idris2.checkOnType.enabled` on by default (ARCHITECTURE §11). E9 settled from the 0.8.0 source and a live run: `-p` adds no package's dependencies, so the
   shadow directory holds a package file the extension writes (`shadow.ipkg`: the root's `depends`
   and `opts`), which departs from the acceptance item "no `.ipkg`" (whose intent, never the
@@ -932,7 +932,7 @@ M0 → M1 → M2 → M3 → M14).
   pure view over the model.
 - **Open questions.** Q8 (webview stack), Q9 (auto-open).
 - **Upstream.** U2.4 (structured, highlighted hole types).
-- **Status: implemented** (2026-10-30), committed as `026889e`, CI run 41046205065 green on ubuntu and
+- **Status: implemented** (2026-10-30), committed as `a5edffa`, CI run 41046205065 green on ubuntu and
   macOS. Q8 plain TypeScript, Q9 opened by hand (§9).
   Hand-written page tested on Node (`src/webview/view.ts`), messages that name only what the state
   shows, and printing options as settings (`idris2.ideMode.showImplicits`, `showMachineNames`,
@@ -984,7 +984,7 @@ M0 → M1 → M2 → M3 → M14).
   Decide before M8 whether Q23's acceptance covers them, Run all especially. [decided 2026-10-30, §9:
   yes for the Query box and one Run; Run all asks first]
 - **Upstream.** None.
-- **Status: implemented** (2026-10-30), committed as `0761f51`, CI run 41096904577 green on ubuntu and
+- **Status: implemented** (2026-10-30), committed as `58bb841`, CI run 41096904577 green on ubuntu and
   macOS. The REPL, Send to REPL, `:t`/`:doc`, `:r` on
   save, Query… and the `-- >>>` lenses, with the user's two decisions (§9). Three plans met the compiler
   [live]: `--repl <ipkg>` leaves `:r` nothing to reload, so a project's REPL is `--find-ipkg <file>`; the
@@ -1496,9 +1496,9 @@ retiring every backend risk before UI work is preferred.
   not used: its guidelines say not to use it to identify a VS Code extension or integrate it into
   a logo [doc: code.visualstudio.com/brand].
   `test/unit/manifest.test.ts` pins the names and that the icon is not the logo itself.
-- **Version 0.1.0 again**, to be published afresh when the user decides. 0.1.1 (`adb6d2b`,
-  `7923b4d`) was never published. The tag `v0.1.0` stays on the release under the first name
-  (`4de2082`), so this name's first release needs another tag (`CONTRIBUTING.md`, *Releasing*).
+- **Version 0.1.0 again**, to be published afresh when the user decides. 0.1.1 (`c23d9ac`,
+  `83211fa`) was never published. The tag `v0.1.0` stays on the release under the first name
+  (`b94e6e1`), so this name's first release needs another tag (`CONTRIBUTING.md`, *Releasing*).
 - What is known about impersonation, 2026-10-30. The reason for the removal is still unknown.
   Microsoft reviews "extensions that duplicate repository links and logo images for potential
   impersonation" and advises a unique display name and image [doc: its blog *Security and Trust in
@@ -1528,7 +1528,7 @@ retiring every backend risk before UI work is preferred.
   API]. The user decided to ask Microsoft first and then decide (request sent through *Contact
   Microsoft* on 2026-10-24); if the extension is renamed, its
   display name becomes "Idris 2 Language Tools" (`idris2-language-tools`), with an icon of its own.
-  0.1.1 (commit `7923b4d`, package SHA-256 `d21ab0b8…`, checked installed in a separate VS Code
+  0.1.1 (commit `83211fa`, package SHA-256 `d21ab0b8…`, checked installed in a separate VS Code
   [live]) was not published.
 
 **Decided by the user on 2026-10-24 (M5)**
@@ -1575,7 +1575,7 @@ How these were built: `docs/as-built/M5.md`, *Decisions*.
   only, and a pre-release and a release may not share a version [doc, 2026-10-01]. **Published** on
   the Marketplace by the user on 2026-10-01: `etairi.vscode-idris2` 0.1.0, listed as public, preview
   and pre-release; the package the Marketplace serves is byte-identical to the one built from
-  `4de2082` (SHA-256 `9a4ef841…`), which is tagged `v0.1.0` [live, the gallery API]. On Open VSX
+  `b94e6e1` (SHA-256 `9a4ef841…`), which is tagged `v0.1.0` [live, the gallery API]. On Open VSX
   the same day, published by the user: the same package, listed as pre-release and preview; the
   namespace `etairi` stays unverified until the user claims it [live, the Open VSX API]. Removed
   from the Marketplace by Microsoft on 2026-10-02 (*Decided by the user on 2026-10-24 (M6)*, above).
@@ -1726,7 +1726,7 @@ How these were built: `docs/as-built/M5.md`, *Decisions*.
   [src]). The Windows CI job was removed; Windows users are pointed to WSL, where the extension
   runs on Linux. Existing Windows code paths are kept, tested only by simulated-`win32` unit tests
   on macOS/Linux; E13 is closed as out of scope. The last Windows CI run (36482113256, M2 commit
-  `09a3809`) had 25 failing unit tests, all in tests that simulate POSIX paths on a Windows host,
+  `d06e4f7`) had 25 failing unit tests, all in tests that simulate POSIX paths on a Windows host,
   temp-directory cleanup and a socket fault test — none was investigated further.
 
 **Decided by the user on 2026-09-28 (M2 review questions)**
@@ -2079,7 +2079,7 @@ How these were built: `docs/as-built/M5.md`, *Decisions*.
   macOS none in VS Code 1.139.1 [live], so "no collision" holds of VS Code's built-in bindings
   only; on Linux `auto` = `prefix` shadows **Open Chat** (`Ctrl+Alt+I`) in Idris editors [src,
   the workbench bundle], and the Linux list — recorded on 2026-09-30 from the ubuntu job of CI run
-  36715864881 (`263f38f`, VS Code 1.139.1) [live] — is nine `ctrl+c` copy bindings and the two
+  36715864881 (`695625d`, VS Code 1.139.1) [live] — is nine `ctrl+c` copy bindings and the two
   `ctrl+alt+i` Chat bindings, each a single chord: only the first key is shadowed. Keymap extensions are not covered: VSCodeVim's `ctrl+c`
   (when `vim.overrideCtrlC`, true with its defaults) outranks `chords`, since VS Code weighs a
   later extension contribution higher and takes the last binding whose `when` holds [src: VS
@@ -2090,7 +2090,7 @@ How these were built: `docs/as-built/M5.md`, *Decisions*.
   M3's list holds single chords only [live, CI run 36715864881], and no binding of VS Code 1.140.0
   is one of the fifteen chords or starts with one either; its first keys are nine `ctrl+c` copy
   bindings and three `ctrl+alt+i` Chat bindings, single chords [live, CI run 36953444016, ubuntu
-  job, at `982d2fc`]. `ctrl+shift+enter` is **Insert Line Above** (`editor.action.insertLineBefore`,
+  job, at `d86270c`]. `ctrl+shift+enter` is **Insert Line Above** (`editor.action.insertLineBefore`,
   CtrlCmd+Shift+Enter under `editorTextFocus`) in VS Code 1.139.1 and 1.140.0 [src, the workbench
   bundles]; binding it is M7's.
 - **E24** (M4/M5) LSP editing semantics against a real server: does VS Code's

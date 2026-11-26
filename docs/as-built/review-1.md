@@ -1,6 +1,6 @@
 # Review 1: the whole progress, M1–M8
 
-The user's `/code-review` of 2026-10-30 at `ced9c6f`, which followed `docs/review-brief.md`: 14 lanes and
+The user's `/code-review` of 2026-10-30 at `9048aa2`, which followed `docs/review-brief.md`: 14 lanes and
 5 angles, then verifiers per area. Nothing was fixed in the review. Each finding says how it was known:
 [live] on the real compiler, server or VS Code, [unit] the real code with fakes, [src] by reading.
 

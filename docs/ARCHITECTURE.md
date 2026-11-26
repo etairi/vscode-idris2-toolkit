@@ -1131,7 +1131,7 @@ As built, with its deviations from this section's plan: `docs/as-built/M7.md`.
   (CtrlCmd+Alt+I: Ctrl+Alt+I on Linux and Windows) with `mac: 2343` (Cmd+Ctrl+I) and no `when`
   [src, the workbench bundle]; the Linux list of VS Code 1.139.1 is nine `ctrl+c` copy bindings and
   the two `ctrl+alt+i` Chat bindings, each a single chord [live, CI run 36715864881, ubuntu job, at
-  `263f38f`], so only the first key is shadowed. The check covers VS Code's own bindings only: a keymap
+  `695625d`], so only the first key is shadowed. The check covers VS Code's own bindings only: a keymap
   extension's binding of `ctrl+c` (VSCodeVim's, active with its defaults) outranks the `chords`
   bindings, which the README and the setting's description say [src and doc, not run].
   `docs/as-built/M3.md`, *Keybindings*.

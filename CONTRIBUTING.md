@@ -237,7 +237,7 @@ is declared stable.
    ```
 
 5. Tag the published commit: `git tag v<version> && git push origin v<version>`. `v0.1.0` is
-   taken by the release under the first name (`4de2082`), so tag this name's 0.1.0
+   taken by the release under the first name (`b94e6e1`), so tag this name's 0.1.0
    `idris2-toolkit-v0.1.0`.
 
 A release is the same without `--pre-release`, on an even minor version.

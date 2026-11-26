@@ -2,7 +2,7 @@
 
 For the review of the whole progress that the user runs as a separate workflow once M8 is finished
 (ROADMAP §9, decided 2026-10-30). **Last updated after the fixes of review 1.** Start here, then read
-`CLAUDE.md`, which holds the rules the code must keep. Review 1 ran at `ced9c6f`; its findings and fixes
+`CLAUDE.md`, which holds the rules the code must keep. Review 1 ran at `9048aa2`; its findings and fixes
 are in `as-built/review-1.md`. A next round starts with those fixes, which no reviewer has read, then
 the low findings the review reported and nobody triaged.
 
@@ -26,8 +26,8 @@ Spend the effort where the last column is thin.
 | M4 editing, holes | 2026-10-01 | fifteen rounds, a convergence pass, a final review (`as-built/M4.md`, *Review rounds*) |
 | M5 idris2-lsp | 2026-10-02 | **one reviewer**, after the workflow's hit the API limit; read in full only the files listed in `as-built/M5.md`, *Review* |
 | M6 check while typing | 2026-10-24 | **author only** (`as-built/M6.md`, *Review*) |
-| Auto-save rule of M6 (`adb6d2b`) | 2026-10-24 | **author only** |
-| Rename to Idris 2 Language Tools (`ab1e1ba`) | 2026-10-30 | **author only**; no fresh Marketplace listing yet |
+| Auto-save rule of M6 (`c23d9ac`) | 2026-10-24 | **author only** |
+| Rename to Idris 2 Language Tools (`a61eaa2`) | 2026-10-30 | **author only**; no fresh Marketplace listing yet |
 | M7 goal panel | 2026-10-30 | **author only** (`as-built/M7.md`, *Review*) |
 | M8 REPL, Query, `-- >>>` lenses | 2026-10-30 | **author only** (`as-built/M8.md`, *Review*) |
 | All of the above | 2026-10-30 | review 1: 14 lanes, 5 angles, verifiers (`as-built/review-1.md`) |

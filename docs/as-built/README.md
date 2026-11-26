@@ -9,17 +9,17 @@ entry pointing here.
 
 | File | Milestone | Done | Commits | Green CI run |
 |---|---|---|---|---|
-| [`M0.md`](M0.md) | Language foundation and engineering harness | 2026-09-27 | `90ce347`, `eb29a8f`, `0cb58b0` | 36327566094 (ubuntu, macOS, Windows) |
-| [`M1.md`](M1.md) | Toolchain and project discovery | 2026-09-27 | `8de65af`, `3643ba7`, `6334a30` | 36349376366 (ubuntu, macOS, Windows) |
-| [`M2.md`](M2.md) | IDE-mode core: transport, session, diagnostics | 2026-09-28 | `09a3809`, `2486530` | 36483316082 (ubuntu, macOS) |
-| [`M3.md`](M3.md) | Read-only intelligence over IDE mode | 2026-09-29 | `04e96aa`, `263f38f` | 36674477234 (ubuntu, macOS; on `04e96aa`) |
-| [`M4.md`](M4.md) | Interactive editing and holes (IDE mode) | 2026-10-01 | `982d2fc` | 36953444016 (ubuntu, macOS) |
-| [`M5.md`](M5.md) | idris2-lsp backend and routing (and M4's LSP half) | 2026-10-02 (integrated) | `e4eedaa` | 39986288643 (ubuntu, macOS) |
-| [`M6.md`](M6.md) | Check-while-typing: shadow typecheck of unsaved buffers | 2026-10-24 | `ddabd4f` | 40004468317 (ubuntu, macOS) |
-| [`M7.md`](M7.md) | Goal panel (webview) | 2026-10-30 | `026889e` | 41046205065 (ubuntu, macOS) |
-| [`M8.md`](M8.md) | REPL terminal and doc-eval | 2026-10-30 | `0761f51` | 41096904577 (ubuntu, macOS; second attempt) |
+| [`M0.md`](M0.md) | Language foundation and engineering harness | 2026-09-27 | `e9b0c8c`, `9755f28`, `10c6ab9` | 36327566094 (ubuntu, macOS, Windows) |
+| [`M1.md`](M1.md) | Toolchain and project discovery | 2026-09-27 | `5eb82b4`, `0481240`, `92ac113` | 36349376366 (ubuntu, macOS, Windows) |
+| [`M2.md`](M2.md) | IDE-mode core: transport, session, diagnostics | 2026-09-28 | `d06e4f7`, `f5b9372` | 36483316082 (ubuntu, macOS) |
+| [`M3.md`](M3.md) | Read-only intelligence over IDE mode | 2026-09-29 | `7c42627`, `695625d` | 36674477234 (ubuntu, macOS; on `7c42627`) |
+| [`M4.md`](M4.md) | Interactive editing and holes (IDE mode) | 2026-10-01 | `d86270c` | 36953444016 (ubuntu, macOS) |
+| [`M5.md`](M5.md) | idris2-lsp backend and routing (and M4's LSP half) | 2026-10-02 (integrated) | `80b0d96` | 39986288643 (ubuntu, macOS) |
+| [`M6.md`](M6.md) | Check-while-typing: shadow typecheck of unsaved buffers | 2026-10-24 | `db07606` | 40004468317 (ubuntu, macOS) |
+| [`M7.md`](M7.md) | Goal panel (webview) | 2026-10-30 | `a5edffa` | 41046205065 (ubuntu, macOS) |
+| [`M8.md`](M8.md) | REPL terminal and doc-eval | 2026-10-30 | `58bb841` | 41096904577 (ubuntu, macOS; second attempt) |
 
-[`review-1.md`](review-1.md) is the first review of the whole progress (2026-10-30, at `ced9c6f`): its
+[`review-1.md`](review-1.md) is the first review of the whole progress (2026-10-30, at `9048aa2`): its
 findings, how each was known, and the fix of each high and medium one.
 
 ## How these files were made
@@ -38,7 +38,7 @@ introduction per section were added; wording, evidence tags and dates are unchan
 
 What the documents they came from still say about these parts: ROADMAP §5 a Status entry per
 milestone; ARCHITECTURE a short "As built" paragraph per section naming what the record covers.
-A script (not kept in the repository) checked the move against the documents at `2486530`:
+A script (not kept in the repository) checked the move against the documents at `f5b9372`:
 every moved block occurs verbatim here (69 pieces, the ROADMAP records entry by entry), and of
 the 2,577 sentences, table cells and code lines of the old ROADMAP, ARCHITECTURE and CHANGELOG,
 all but 43 occur unchanged in the new documents; those 43 were rewritten on purpose —

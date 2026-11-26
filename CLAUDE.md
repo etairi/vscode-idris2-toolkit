@@ -10,14 +10,14 @@ Guidance for Claude Code when working in this repository (a VS Code extension fo
   placeholders for future parts are the README files in `src/` and `test/`. M0 is implemented
   and accepted (2026-09-27, `docs/as-built/M0.md`); M1 is implemented (2026-09-27,
   `docs/as-built/M1.md`, which lists its deviations from the M1 text); M2 is implemented
-  (2026-09-28, `docs/as-built/M2.md`, likewise); M3 is implemented (2026-09-29, commits `04e96aa`
-  and `263f38f`, `docs/as-built/M3.md`, likewise); M4 is implemented for IDE mode (2026-10-01,
-  commit `982d2fc`, `docs/as-built/M4.md`, likewise; its LSP half — `LspBackend.edit()`,
+  (2026-09-28, `docs/as-built/M2.md`, likewise); M3 is implemented (2026-09-29, commits `7c42627`
+  and `695625d`, `docs/as-built/M3.md`, likewise); M4 is implemented for IDE mode (2026-10-01,
+  commit `d86270c`, `docs/as-built/M4.md`, likewise; its LSP half — `LspBackend.edit()`,
   `holes()` and the contract suite — was M5's, which shipped second); M5 is implemented (2026-10-02,
-  commit `e4eedaa`, `docs/as-built/M5.md`, likewise); M6 is implemented (2026-10-24, commit
-  `ddabd4f`, `docs/as-built/M6.md`, likewise: its shadow directory holds a package file, against an
-  acceptance item, which the user kept for now); M7 is implemented (2026-10-30, commit `026889e`,
-  `docs/as-built/M7.md`, likewise); M8 is implemented (2026-10-30, commit `0761f51`, `docs/as-built/M8.md`, likewise).
+  commit `80b0d96`, `docs/as-built/M5.md`, likewise); M6 is implemented (2026-10-24, commit
+  `db07606`, `docs/as-built/M6.md`, likewise: its shadow directory holds a package file, against an
+  acceptance item, which the user kept for now); M7 is implemented (2026-10-30, commit `a5edffa`,
+  `docs/as-built/M7.md`, likewise); M8 is implemented (2026-10-30, commit `58bb841`, `docs/as-built/M8.md`, likewise).
   The whole-progress review the user runs after M8 starts from
   `docs/review-brief.md`, kept up to date; its first round, findings and fixes, is
   `docs/as-built/review-1.md`.
